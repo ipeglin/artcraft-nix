@@ -159,6 +159,12 @@
           "file": "designcraft-0.21.1-linux-x86_64.AppImage",
           "bin": "designcraft",
           "hash": "sha256-uwj2OcoDbaDScayh8fTJvXEUFcT34IW8G/Qtex9uDAM="
+        },
+        "0.22.0": {
+          "tag": "v0.22.0",
+          "file": "designcraft-0.22.0-linux-x86_64.AppImage",
+          "bin": "designcraft",
+          "hash": "sha256-+EjUZ+RixAjcqxZtcPTBtKhHzA0pdeWTRB8D11Kn76Q="
         }
       }
     },
@@ -334,6 +340,12 @@
           "file": "effectcraft-0.25.1-linux-x86_64.AppImage",
           "bin": "effectcraft",
           "hash": "sha256-faFPXKggJ+LLcJ3JGAbHDOQf9DKt8n0tCjeInSG3obo="
+        },
+        "0.26.0": {
+          "tag": "v0.26.0",
+          "file": "effectcraft-0.26.0-linux-x86_64.AppImage",
+          "bin": "effectcraft",
+          "hash": "sha256-NLs6oo4HrZEGUTN7VkiNjyMeXo/GQ9pmeCeeZgeyXos="
         }
       }
     },
