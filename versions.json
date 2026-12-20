@@ -165,6 +165,12 @@
           "file": "designcraft-0.22.0-linux-x86_64.AppImage",
           "bin": "designcraft",
           "hash": "sha256-+EjUZ+RixAjcqxZtcPTBtKhHzA0pdeWTRB8D11Kn76Q="
+        },
+        "0.23.0": {
+          "tag": "v0.23.0",
+          "file": "designcraft-0.23.0-linux-x86_64.AppImage",
+          "bin": "designcraft",
+          "hash": "sha256-tlTRLQMt7PWjPV7ZoG3YhDv5ZjGMHHEtdPxbVcvYDSY="
         }
       }
     },
