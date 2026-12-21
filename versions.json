@@ -352,6 +352,12 @@
           "file": "effectcraft-0.26.0-linux-x86_64.AppImage",
           "bin": "effectcraft",
           "hash": "sha256-NLs6oo4HrZEGUTN7VkiNjyMeXo/GQ9pmeCeeZgeyXos="
+        },
+        "0.27.0": {
+          "tag": "v0.27.0",
+          "file": "effectcraft-0.27.0-linux-x86_64.AppImage",
+          "bin": "effectcraft",
+          "hash": "sha256-ajPzkvx0x/f+nGyUNvZ3PGAr/P0fnZdBHaKllKYesBc="
         }
       }
     },
